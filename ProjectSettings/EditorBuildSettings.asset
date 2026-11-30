@@ -6,7 +6,16 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/EnchantedForsetScene.unity
+    path: Assets/Scenes/MainMenu.unity
+    guid: 8caec79f1b4e9b44595f20ecc0688f54
+  - enabled: 1
+    path: Assets/Scenes/Level1.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Level2.unity
+    guid: 89b2f41fc78b40844b87a6cb97c17deb
+  - enabled: 1
+    path: Assets/Scenes/Level3.unity
+    guid: 3ab023bca2db8f644b2189bf13d4d102
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

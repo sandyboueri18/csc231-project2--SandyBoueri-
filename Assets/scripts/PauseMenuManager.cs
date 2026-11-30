@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -7,7 +6,6 @@ public class PauseMenuManager : MonoBehaviour
 {
     [Header("UI Panels")]
     public GameObject pauseMenuPanel;
-    public GameObject mainMenuPanel;
     public GameObject levelCompletePanel;
     public GameObject gameOverPanel;
 
@@ -25,8 +23,7 @@ public class PauseMenuManager : MonoBehaviour
 
         if (Keyboard.current.escapeKey.wasPressedThisFrame)
         {
-           
-            if (mainMenuPanel.activeSelf ||levelCompletePanel.activeSelf ||gameOverPanel.activeSelf)
+            if (levelCompletePanel.activeSelf || gameOverPanel.activeSelf)
                 return;
 
             if (isPaused)
@@ -63,8 +60,6 @@ public class PauseMenuManager : MonoBehaviour
     {
         Time.timeScale = 1f;
 
-        Debug.Log("Quitting game...");
-
-        Application.Quit();
+        SceneManager.LoadScene("MainMenu");
     }
 }
