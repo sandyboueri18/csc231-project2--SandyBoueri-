@@ -275,11 +275,6 @@ public class ForestGuardianMovement : MonoBehaviour
 
     private bool isGrounded()
     {
-        if (body != null && body.linearVelocity.y > 0f)
-        {
-            return false;
-        }
-
         if (groundCheck == null)
         {
             return false;
@@ -294,10 +289,24 @@ public class ForestGuardianMovement : MonoBehaviour
                 !hit.isTrigger &&
                 hit.attachedRigidbody != body)
             {
-                return true;
+                MovingPlatform platform =
+                    hit.GetComponentInParent<MovingPlatform>();
+
+                float groundVelocityY = platform != null
+                    ? platform.PlatformVelocity.y
+                    : 0f;
+
+                float relativeVelocityY =
+                    body.linearVelocity.y - groundVelocityY;
+
+                if (relativeVelocityY <= 0.5f)
+                {
+                    return true;
+                }
             }
         }
 
         return false;
     }
+
 }

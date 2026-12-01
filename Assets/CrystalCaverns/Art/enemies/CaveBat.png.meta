@@ -1,0 +1,597 @@
+fileFormatVersion: 2
+guid: 4f22af63d34b7d54681bbb10e6176d83
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2428096182683833468
+    second: CaveBat_0
+  - first:
+      213: -7567577912157286838
+    second: CaveBat_1
+  - first:
+      213: -500062454146728519
+    second: CaveBat_2
+  - first:
+      213: -1001292405005749892
+    second: CaveBat_3
+  - first:
+      213: -5967002307205281470
+    second: CaveBat_4
+  - first:
+      213: 7865868945002359831
+    second: CaveBat_5
+  - first:
+      213: 6164044441027570295
+    second: CaveBat_6
+  - first:
+      213: 7210384077591959292
+    second: CaveBat_7
+  - first:
+      213: 8450100653299591593
+    second: CaveBat_8
+  - first:
+      213: -7514495711331551014
+    second: CaveBat_9
+  - first:
+      213: -1436172282298098273
+    second: CaveBat_10
+  - first:
+      213: -3804516017031567948
+    second: CaveBat_11
+  - first:
+      213: -1410543576070081276
+    second: CaveBat_12
+  - first:
+      213: 3015475916024292799
+    second: CaveBat_13
+  - first:
+      213: -5230051861986884748
+    second: CaveBat_14
+  - first:
+      213: -3354634164972020791
+    second: CaveBat_15
+  - first:
+      213: -4788541868391854880
+    second: CaveBat_16
+  - first:
+      213: 142394809446535743
+    second: CaveBat_17
+  - first:
+      213: -3566201309393151574
+    second: CaveBat_18
+  - first:
+      213: 1818561656894462556
+    second: CaveBat_19
+  - first:
+      213: 3403257439820330892
+    second: CaveBat_20
+  - first:
+      213: 1900933440919757346
+    second: CaveBat_21
+  - first:
+      213: -24078438942574002
+    second: CaveBat_22
+  - first:
+      213: 1023205471559332738
+    second: CaveBat_23
+  - first:
+      213: 8550353277557991225
+    second: CaveBat_24
+  - first:
+      213: 4160403785564498426
+    second: CaveBat_25
+  - first:
+      213: 735273883965283986
+    second: CaveBat_26
+  - first:
+      213: 4197400354707468217
+    second: CaveBat_27
+  - first:
+      213: -2947770884744099446
+    second: CaveBat_28
+  - first:
+      213: -3277144247832932231
+    second: CaveBat_29
+  - first:
+      213: 5612523071473808601
+    second: CaveBat_30
+  - first:
+      213: 1640582451379436406
+    second: CaveBat_31
+  - first:
+      213: 1720025246499342148
+    second: CaveBat_32
+  - first:
+      213: 3593721787677771046
+    second: CaveBat_33
+  - first:
+      213: 6989874455758170290
+    second: CaveBat_34
+  - first:
+      213: -1856363722068510814
+    second: CaveBat_35
+  - first:
+      213: -643104216158784744
+    second: CaveBat_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CaveBat_2
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 514
+        width: 326
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bdf21fe8db6f09f0800000000000000
+      internalID: -500062454146728519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveBat_6
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 274
+        width: 326
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a6b27b2c51b8550800000000000000
+      internalID: 6164044441027570295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveBat_11
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 523
+        width: 326
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5ac86f6d4a33bc0800000000000000
+      internalID: -3804516017031567948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveBat_13
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 265
+        width: 326
+        height: 222
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5af537e5f19d920800000000000000
+      internalID: 3015475916024292799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveBat_14
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 520
+        width: 326
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473c661aa8f1b67b0800000000000000
+      internalID: -5230051861986884748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveBat_15
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 268
+        width: 326
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb14752002f171d0800000000000000
+      internalID: -3354634164972020791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveBat_16
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 474
+        width: 326
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec0b6e9a8eab8db0800000000000000
+      internalID: -4788541868391854880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveBat_18
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 272
+        width: 326
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9961cbdce428ec0800000000000000
+      internalID: -3566201309393151574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveBat_20
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 509
+        width: 336
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8732bb3c9cca3f20800000000000000
+      internalID: 3403257439820330892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveBat_25
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 48
+        width: 326
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af923c04339bcb930800000000000000
+      internalID: 4160403785564498426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveBat_26
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 25
+        width: 326
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e5f5aa3b7343a00800000000000000
+      internalID: 735273883965283986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveBat_27
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 22
+        width: 326
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bfef624269204a30800000000000000
+      internalID: 4197400354707468217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveBat_28
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 18
+        width: 326
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89c69f8ff96717d0800000000000000
+      internalID: -2947770884744099446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveBat_31
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 0
+        width: 326
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bf53f1c0584c610800000000000000
+      internalID: 1640582451379436406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveBat_34
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 27
+        width: 326
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8ea0898c5010160800000000000000
+      internalID: 6989874455758170290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6c6fe00155d970a48b2e8fa70297aee2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CaveBat_0: -2428096182683833468
+      CaveBat_1: -7567577912157286838
+      CaveBat_10: -1436172282298098273
+      CaveBat_11: -3804516017031567948
+      CaveBat_12: -1410543576070081276
+      CaveBat_13: 3015475916024292799
+      CaveBat_14: -5230051861986884748
+      CaveBat_15: -3354634164972020791
+      CaveBat_16: -4788541868391854880
+      CaveBat_17: 142394809446535743
+      CaveBat_18: -3566201309393151574
+      CaveBat_19: 1818561656894462556
+      CaveBat_2: -500062454146728519
+      CaveBat_20: 3403257439820330892
+      CaveBat_21: 1900933440919757346
+      CaveBat_22: -24078438942574002
+      CaveBat_23: 1023205471559332738
+      CaveBat_24: 8550353277557991225
+      CaveBat_25: 4160403785564498426
+      CaveBat_26: 735273883965283986
+      CaveBat_27: 4197400354707468217
+      CaveBat_28: -2947770884744099446
+      CaveBat_29: -3277144247832932231
+      CaveBat_3: -1001292405005749892
+      CaveBat_30: 5612523071473808601
+      CaveBat_31: 1640582451379436406
+      CaveBat_32: 1720025246499342148
+      CaveBat_33: 3593721787677771046
+      CaveBat_34: 6989874455758170290
+      CaveBat_35: -1856363722068510814
+      CaveBat_36: -643104216158784744
+      CaveBat_4: -5967002307205281470
+      CaveBat_5: 7865868945002359831
+      CaveBat_6: 6164044441027570295
+      CaveBat_7: 7210384077591959292
+      CaveBat_8: 8450100653299591593
+      CaveBat_9: -7514495711331551014
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

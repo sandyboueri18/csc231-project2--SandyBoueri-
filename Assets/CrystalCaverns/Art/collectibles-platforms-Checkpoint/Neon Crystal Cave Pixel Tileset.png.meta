@@ -1,0 +1,607 @@
+fileFormatVersion: 2
+guid: ff43a9b19016f414299784e14f7634d6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8353699212739156927
+    second: Neon Crystal Cave Pixel Tileset_0
+  - first:
+      213: -3461545285945529374
+    second: Neon Crystal Cave Pixel Tileset_1
+  - first:
+      213: 6094134868360844154
+    second: Neon Crystal Cave Pixel Tileset_2
+  - first:
+      213: 5179952907705402961
+    second: Neon Crystal Cave Pixel Tileset_3
+  - first:
+      213: 4379915204516880889
+    second: Neon Crystal Cave Pixel Tileset_4
+  - first:
+      213: 4773393748042078325
+    second: Neon Crystal Cave Pixel Tileset_5
+  - first:
+      213: -4547995515961850997
+    second: Neon Crystal Cave Pixel Tileset_6
+  - first:
+      213: -1698830172842637293
+    second: Neon Crystal Cave Pixel Tileset_7
+  - first:
+      213: -6421319638671798167
+    second: Neon Crystal Cave Pixel Tileset_8
+  - first:
+      213: -5255449527349234792
+    second: Neon Crystal Cave Pixel Tileset_9
+  - first:
+      213: 2683352639163666768
+    second: Neon Crystal Cave Pixel Tileset_10
+  - first:
+      213: -6596479286710339801
+    second: Neon Crystal Cave Pixel Tileset_11
+  - first:
+      213: -9142521921126250239
+    second: Neon Crystal Cave Pixel Tileset_12
+  - first:
+      213: -4037939907560415351
+    second: Neon Crystal Cave Pixel Tileset_13
+  - first:
+      213: 3302831161495347068
+    second: Neon Crystal Cave Pixel Tileset_14
+  - first:
+      213: -5844950464481858494
+    second: Neon Crystal Cave Pixel Tileset_15
+  - first:
+      213: 8495004181864513346
+    second: Neon Crystal Cave Pixel Tileset_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_0
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 399
+        width: 75
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb17c79c2d4ee370800000000000000
+      internalID: 8353699212739156927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 774
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ebe94907ee16ffc0800000000000000
+      internalID: -3461545285945529374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_2
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 174
+        width: 395
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7358f9ef57b29450800000000000000
+      internalID: 6094134868360844154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_3
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 349
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156480999b3e2e740800000000000000
+      internalID: 5179952907705402961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_4
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 354
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1af873ca598cc30800000000000000
+      internalID: 4379915204516880889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_5
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 346
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5785e15c2508e3240800000000000000
+      internalID: 4773393748042078325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_6
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 206
+        width: 190
+        height: 197
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83460fac2642e0c0800000000000000
+      internalID: -4547995515961850997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_7
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 323
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318cff565fa8c68e0800000000000000
+      internalID: -1698830172842637293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_8
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 0
+        width: 343
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9605abb6fc3e2e6a0800000000000000
+      internalID: -6421319638671798167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_9
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 192
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893ba5bdf74e017b0800000000000000
+      internalID: -5255449527349234792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_10
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 155
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0511570220f2d3520800000000000000
+      internalID: 2683352639163666768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_11
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 0
+        width: 263
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7277863d9099474a0800000000000000
+      internalID: -6596479286710339801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_12
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 168
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1094c0c70cc3f1180800000000000000
+      internalID: -9142521921126250239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_13
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 171
+        width: 150
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98fdc794c0b56f7c0800000000000000
+      internalID: -4037939907560415351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_14
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 178
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f5506317306dd20800000000000000
+      internalID: 3302831161495347068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_15
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 0
+        width: 187
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24cedca358092eea0800000000000000
+      internalID: -5844950464481858494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_16
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 0
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ffd718b4154e570800000000000000
+      internalID: 8495004181864513346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_17
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 378
+        width: 239
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cd7b2012f60a744db000a9271e167c6
+      internalID: -68288417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Crystal Cave Pixel Tileset_18
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 399
+        width: 275
+        height: 173
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4e5e0e4bc86fd14c86ea47daae15722
+      internalID: 125559823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7526f378e18de73499b47b0dfe5aba48
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Neon Crystal Cave Pixel Tileset_0: 8353699212739156927
+      Neon Crystal Cave Pixel Tileset_1: -3461545285945529374
+      Neon Crystal Cave Pixel Tileset_10: 2683352639163666768
+      Neon Crystal Cave Pixel Tileset_11: -6596479286710339801
+      Neon Crystal Cave Pixel Tileset_12: -9142521921126250239
+      Neon Crystal Cave Pixel Tileset_13: -4037939907560415351
+      Neon Crystal Cave Pixel Tileset_14: 3302831161495347068
+      Neon Crystal Cave Pixel Tileset_15: -5844950464481858494
+      Neon Crystal Cave Pixel Tileset_16: 8495004181864513346
+      Neon Crystal Cave Pixel Tileset_17: -68288417
+      Neon Crystal Cave Pixel Tileset_18: 125559823
+      Neon Crystal Cave Pixel Tileset_2: 6094134868360844154
+      Neon Crystal Cave Pixel Tileset_3: 5179952907705402961
+      Neon Crystal Cave Pixel Tileset_4: 4379915204516880889
+      Neon Crystal Cave Pixel Tileset_5: 4773393748042078325
+      Neon Crystal Cave Pixel Tileset_6: -4547995515961850997
+      Neon Crystal Cave Pixel Tileset_7: -1698830172842637293
+      Neon Crystal Cave Pixel Tileset_8: -6421319638671798167
+      Neon Crystal Cave Pixel Tileset_9: -5255449527349234792
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
