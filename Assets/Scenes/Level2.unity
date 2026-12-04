@@ -1100,8 +1100,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286704845
-  m_fontColor: {r: 0.8039216, g: 0.9254902, b: 0.5058824, a: 1}
+    rgba: 4293714561
+  m_fontColor: {r: 0.5058824, g: 0.8862745, b: 0.9254902, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -7629,8 +7629,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286704845
-  m_fontColor: {r: 0.8039216, g: 0.9254902, b: 0.5058824, a: 1}
+    rgba: 4293714561
+  m_fontColor: {r: 0.5058824, g: 0.8852397, b: 0.9254902, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -7713,6 +7713,7 @@ GameObject:
   - component: {fileID: 460629804}
   - component: {fileID: 460629807}
   - component: {fileID: 460629808}
+  - component: {fileID: 460629809}
   m_Layer: 0
   m_Name: CavePortal
   m_TagString: Untagged
@@ -7879,6 +7880,103 @@ MonoBehaviour:
   portalAnimator: {fileID: 460629807}
   levelCompleteManager: {fileID: 1476845137}
   completionDelay: 1.8
+--- !u!82 &460629809
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 460629803}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: -261587988080634980, guid: 149e1e0db91ca8445960b23c666258c4, type: 2}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &461643537
 GameObject:
   m_ObjectHideFlags: 0
@@ -7945,8 +8043,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286704845
-  m_fontColor: {r: 0.8039216, g: 0.9254902, b: 0.5058824, a: 1}
+    rgba: 4293714561
+  m_fontColor: {r: 0.5058824, g: 0.8862745, b: 0.9254902, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -25950,9 +26048,9 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: b8dbde32920ecf042aa2ed0f2766f84d, type: 3}
+  m_Resource: {fileID: 8300000, guid: 422072bbf6b408240a8b5e2202755ece, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.1
+  m_Volume: 0.3
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -27792,13 +27890,13 @@ RectTransform:
   m_LocalScale: {x: 1.0778, y: 1.0778, z: 1.0778}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1516879420}
+  - {fileID: 1282126806}
   - {fileID: 1786630165}
   - {fileID: 1095064293}
   - {fileID: 1789807056}
   - {fileID: 134812197}
   - {fileID: 275787276}
-  - {fileID: 1282126806}
-  - {fileID: 1516879420}
   m_Father: {fileID: 1476845134}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -28942,8 +29040,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286704845
-  m_fontColor: {r: 0.8039216, g: 0.9254902, b: 0.5058824, a: 1}
+    rgba: 4293714561
+  m_fontColor: {r: 0.5058824, g: 0.8862745, b: 0.9254902, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -29955,7 +30053,7 @@ AudioSource:
   m_GameObject: {fileID: 1955183606}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -261587988080634980, guid: 149e1e0db91ca8445960b23c666258c4, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 0

@@ -19,6 +19,7 @@ public class FullGameMenuManager : MonoBehaviour
 
     private void Start()
     {
+       // LevelProgressManager.ResetProgress();
         Time.timeScale = 1f;
         ShowMainMenu();
         UpdateLevelButtons();
