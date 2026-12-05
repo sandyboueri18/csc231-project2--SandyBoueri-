@@ -1,0 +1,1211 @@
+fileFormatVersion: 2
+guid: a084b03756772944c8e6e50f03856efc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7315932072768378456
+    second: Golem Ground Slam Animation Frames_0
+  - first:
+      213: -7307671921600576266
+    second: Golem Ground Slam Animation Frames_1
+  - first:
+      213: -9217538302683941249
+    second: Golem Ground Slam Animation Frames_2
+  - first:
+      213: -7285502549160856878
+    second: Golem Ground Slam Animation Frames_3
+  - first:
+      213: -1832024994742126273
+    second: Golem Ground Slam Animation Frames_4
+  - first:
+      213: 8795320940314269261
+    second: Golem Ground Slam Animation Frames_5
+  - first:
+      213: 8003099287936289190
+    second: Golem Ground Slam Animation Frames_6
+  - first:
+      213: -3869225437734534400
+    second: Golem Ground Slam Animation Frames_7
+  - first:
+      213: -6555482159263984296
+    second: Golem Ground Slam Animation Frames_8
+  - first:
+      213: -9045420774435099073
+    second: Golem Ground Slam Animation Frames_9
+  - first:
+      213: -6422589140256892289
+    second: Golem Ground Slam Animation Frames_10
+  - first:
+      213: -5288036397536673971
+    second: Golem Ground Slam Animation Frames_11
+  - first:
+      213: -747008298473328049
+    second: Golem Ground Slam Animation Frames_12
+  - first:
+      213: 2738734987565718742
+    second: Golem Ground Slam Animation Frames_13
+  - first:
+      213: 6606905828750258637
+    second: Golem Ground Slam Animation Frames_14
+  - first:
+      213: -5492729280783649258
+    second: Golem Ground Slam Animation Frames_15
+  - first:
+      213: 8592403917216927653
+    second: Golem Ground Slam Animation Frames_16
+  - first:
+      213: -1827801524615675052
+    second: Golem Ground Slam Animation Frames_17
+  - first:
+      213: 6401773915838922239
+    second: Golem Ground Slam Animation Frames_18
+  - first:
+      213: -2694686413035126989
+    second: Golem Ground Slam Animation Frames_19
+  - first:
+      213: -2451192518484459656
+    second: Golem Ground Slam Animation Frames_20
+  - first:
+      213: -342269761836656031
+    second: Golem Ground Slam Animation Frames_21
+  - first:
+      213: 4676325732079052539
+    second: Golem Ground Slam Animation Frames_22
+  - first:
+      213: -3400166657972444138
+    second: Golem Ground Slam Animation Frames_23
+  - first:
+      213: 5060782882881713831
+    second: Golem Ground Slam Animation Frames_24
+  - first:
+      213: 6673300480727351611
+    second: Golem Ground Slam Animation Frames_25
+  - first:
+      213: -4841959006337526330
+    second: Golem Ground Slam Animation Frames_26
+  - first:
+      213: -4923302365919163494
+    second: Golem Ground Slam Animation Frames_27
+  - first:
+      213: -307437292053109996
+    second: Golem Ground Slam Animation Frames_28
+  - first:
+      213: -4353886105430957592
+    second: Golem Ground Slam Animation Frames_29
+  - first:
+      213: 263463381032332615
+    second: Golem Ground Slam Animation Frames_30
+  - first:
+      213: -1015248086516925689
+    second: Golem Ground Slam Animation Frames_31
+  - first:
+      213: -9042539617616351629
+    second: Golem Ground Slam Animation Frames_32
+  - first:
+      213: 7428823495952921848
+    second: Golem Ground Slam Animation Frames_33
+  - first:
+      213: -2204892910663969524
+    second: Golem Ground Slam Animation Frames_34
+  - first:
+      213: -6786250967025723470
+    second: Golem Ground Slam Animation Frames_35
+  - first:
+      213: -4484813520083430902
+    second: Golem Ground Slam Animation Frames_36
+  - first:
+      213: -5060649442293525356
+    second: Golem Ground Slam Animation Frames_37
+  - first:
+      213: -5852102867659519102
+    second: Golem Ground Slam Animation Frames_38
+  - first:
+      213: 7022023273911104651
+    second: Golem Ground Slam Animation Frames_39
+  - first:
+      213: -1335748743262016690
+    second: Golem Ground Slam Animation Frames_40
+  - first:
+      213: -7583993173897968647
+    second: Golem Ground Slam Animation Frames_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 612
+        width: 269
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9e0c19a86987a90800000000000000
+      internalID: -7315932072768378456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_1
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 596
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4c6e1ea1fe59a90800000000000000
+      internalID: -7307671921600576266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_2
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 616
+        width: 90
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7677f410c9b41080800000000000000
+      internalID: -9217538302683941249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_3
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 570
+        width: 194
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d270132802b4ea90800000000000000
+      internalID: -7285502549160856878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_4
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 675
+        width: 65
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3932c849f65396e0800000000000000
+      internalID: -1832024994742126273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_5
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 634
+        width: 122
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d469cfcabc14f0a70800000000000000
+      internalID: 8795320940314269261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_6
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 675
+        width: 47
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9cf9f6668b01f60800000000000000
+      internalID: 8003099287936289190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_7
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 657
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0038de3e6ffbd4ac0800000000000000
+      internalID: -3869225437734534400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_8
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 674
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855d8a565bf3605a0800000000000000
+      internalID: -6555482159263984296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_9
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 610
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e6bd7fab5387280800000000000000
+      internalID: -9045420774435099073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_10
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 544
+        width: 250
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ad4bc84316ed6a0800000000000000
+      internalID: -6422589140256892289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 355
+        height: 502
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f7d75e9ee1d96b0800000000000000
+      internalID: -5288036397536673971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_12
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 176
+        width: 331
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f427a3d09e712a5f0800000000000000
+      internalID: -747008298473328049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_13
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 15
+        width: 349
+        height: 566
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dcd9c3f5f0f10620800000000000000
+      internalID: 2738734987565718742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_14
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 176
+        width: 345
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1fd1ba8d170bb50800000000000000
+      internalID: 6606905828750258637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_15
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 488
+        width: 341
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616f08322d7e5c3b0800000000000000
+      internalID: -5492729280783649258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_16
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 124
+        width: 413
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5afc36496d95e3770800000000000000
+      internalID: 8592403917216927653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_17
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 159
+        width: 391
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4538d5d823852a6e0800000000000000
+      internalID: -1827801524615675052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_18
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 17
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffdb0f9557ba7d850800000000000000
+      internalID: 6401773915838922239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_19
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 22
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f38f10cfc8a9ad0800000000000000
+      internalID: -2694686413035126989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_20
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 0
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f73a3346d9bfdd0800000000000000
+      internalID: -2451192518484459656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_21
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 33
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a5e5c0773004bf0800000000000000
+      internalID: -342269761836656031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_22
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 18
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf627922a75a5e040800000000000000
+      internalID: 4676325732079052539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_23
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 38
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614ec6e707e20d0d0800000000000000
+      internalID: -3400166657972444138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_24
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 15
+        width: 158
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6ba8308338b3640800000000000000
+      internalID: 5060782882881713831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_25
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 17
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3182393e635c9c50800000000000000
+      internalID: 6673300480727351611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_26
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 32
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c59f3200f7edccb0800000000000000
+      internalID: -4841959006337526330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_27
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 30
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b4c8d359aecabb0800000000000000
+      internalID: -4923302365919163494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_28
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 55
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41367786963cbbbf0800000000000000
+      internalID: -307437292053109996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_29
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 26
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1674da7a3e393c0800000000000000
+      internalID: -4353886105430957592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_30
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 15
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d61c59c8208a300800000000000000
+      internalID: 263463381032332615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_31
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 33
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b734c8e3d19e1f0800000000000000
+      internalID: -1015248086516925689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_32
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 47
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ea4909022728280800000000000000
+      internalID: -9042539617616351629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_33
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 15
+        width: 60
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f479572c9b781760800000000000000
+      internalID: 7428823495952921848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_34
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 0
+        width: 103
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05d81c6495a661e0800000000000000
+      internalID: -2204892910663969524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_35
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 25
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7d7c953b462d1a0800000000000000
+      internalID: -6786250967025723470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_36
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 22
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02de837dddb2c1c0800000000000000
+      internalID: -4484813520083430902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_37
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 81
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494d05b0526f4c9b0800000000000000
+      internalID: -5060649442293525356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_38
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 29
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b0c18927729cea0800000000000000
+      internalID: -5852102867659519102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_39
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 61
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b843ffd96fc337160800000000000000
+      internalID: 7022023273911104651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_40
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 55
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b61b85897767de0800000000000000
+      internalID: -1335748743262016690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem Ground Slam Animation Frames_41
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 17
+        width: 75
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f303dad36e30c690800000000000000
+      internalID: -7583993173897968647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Golem Ground Slam Animation Frames_0: -7315932072768378456
+      Golem Ground Slam Animation Frames_1: -7307671921600576266
+      Golem Ground Slam Animation Frames_10: -6422589140256892289
+      Golem Ground Slam Animation Frames_11: -5288036397536673971
+      Golem Ground Slam Animation Frames_12: -747008298473328049
+      Golem Ground Slam Animation Frames_13: 2738734987565718742
+      Golem Ground Slam Animation Frames_14: 6606905828750258637
+      Golem Ground Slam Animation Frames_15: -5492729280783649258
+      Golem Ground Slam Animation Frames_16: 8592403917216927653
+      Golem Ground Slam Animation Frames_17: -1827801524615675052
+      Golem Ground Slam Animation Frames_18: 6401773915838922239
+      Golem Ground Slam Animation Frames_19: -2694686413035126989
+      Golem Ground Slam Animation Frames_2: -9217538302683941249
+      Golem Ground Slam Animation Frames_20: -2451192518484459656
+      Golem Ground Slam Animation Frames_21: -342269761836656031
+      Golem Ground Slam Animation Frames_22: 4676325732079052539
+      Golem Ground Slam Animation Frames_23: -3400166657972444138
+      Golem Ground Slam Animation Frames_24: 5060782882881713831
+      Golem Ground Slam Animation Frames_25: 6673300480727351611
+      Golem Ground Slam Animation Frames_26: -4841959006337526330
+      Golem Ground Slam Animation Frames_27: -4923302365919163494
+      Golem Ground Slam Animation Frames_28: -307437292053109996
+      Golem Ground Slam Animation Frames_29: -4353886105430957592
+      Golem Ground Slam Animation Frames_3: -7285502549160856878
+      Golem Ground Slam Animation Frames_30: 263463381032332615
+      Golem Ground Slam Animation Frames_31: -1015248086516925689
+      Golem Ground Slam Animation Frames_32: -9042539617616351629
+      Golem Ground Slam Animation Frames_33: 7428823495952921848
+      Golem Ground Slam Animation Frames_34: -2204892910663969524
+      Golem Ground Slam Animation Frames_35: -6786250967025723470
+      Golem Ground Slam Animation Frames_36: -4484813520083430902
+      Golem Ground Slam Animation Frames_37: -5060649442293525356
+      Golem Ground Slam Animation Frames_38: -5852102867659519102
+      Golem Ground Slam Animation Frames_39: 7022023273911104651
+      Golem Ground Slam Animation Frames_4: -1832024994742126273
+      Golem Ground Slam Animation Frames_40: -1335748743262016690
+      Golem Ground Slam Animation Frames_41: -7583993173897968647
+      Golem Ground Slam Animation Frames_5: 8795320940314269261
+      Golem Ground Slam Animation Frames_6: 8003099287936289190
+      Golem Ground Slam Animation Frames_7: -3869225437734534400
+      Golem Ground Slam Animation Frames_8: -6555482159263984296
+      Golem Ground Slam Animation Frames_9: -9045420774435099073
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
