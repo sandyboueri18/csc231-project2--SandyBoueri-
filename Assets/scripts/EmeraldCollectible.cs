@@ -1,20 +1,33 @@
-
 using UnityEngine;
 
 public class EmeraldCollectible : MonoBehaviour
 {
     public Animator portalAnimator;
     public CrystalCounter crystalCounter;
+
     [Header("Sound Effects")]
     [SerializeField] private AudioSource audioSource;
     [SerializeField] private AudioClip collectSound;
+
     [Header("Visual Effects")]
     [SerializeField] private ParticleSystem pickupParticles;
 
     [Header("Crystal Spawn Points")]
     public Transform[] spawnPoints;
 
+    [Header("Portal Settings")]
+    [SerializeField] private bool requiresBossDefeat = false;
+
     private int collectedCrystals = 0;
+
+    public bool AllCrystalsCollected
+    {
+        get
+        {
+            return spawnPoints.Length > 0 &&
+                   collectedCrystals >= spawnPoints.Length;
+        }
+    }
 
     private void Start()
     {
@@ -26,12 +39,18 @@ public class EmeraldCollectible : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
+        if (AllCrystalsCollected)
+        {
+            return;
+        }
+
         if (other.GetComponent<ForestGuardianMovement>() != null)
         {
             collectedCrystals++;
 
             crystalCounter.CollectCrystal();
             audioSource.PlayOneShot(collectSound);
+
             if (pickupParticles != null)
             {
                 pickupParticles.transform.position = transform.position;
@@ -40,11 +59,16 @@ public class EmeraldCollectible : MonoBehaviour
 
             Debug.Log("Crystal Collected: " + collectedCrystals);
 
-            if (collectedCrystals >= spawnPoints.Length)
+            if (AllCrystalsCollected)
             {
-                portalAnimator.SetBool("isActivated", true);
+                if (!requiresBossDefeat && portalAnimator != null)
+                {
+                    portalAnimator.SetBool("isActivated", true);
 
-                Debug.Log("All Crystals Collected! Portal Activated!");
+                    Debug.Log("Portal Activated!");
+                }
+
+                Debug.Log("All Crystals Collected!");
 
                 gameObject.SetActive(false);
             }
