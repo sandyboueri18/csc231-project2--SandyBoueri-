@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: 958cd77d4d9a8d9418e0356c4eedb0e6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1642927874297354540
+    second: Purple Crystal Golem Death Animation_0
+  - first:
+      213: -5710907129025700937
+    second: Purple Crystal Golem Death Animation_1
+  - first:
+      213: 2675037668126615536
+    second: Purple Crystal Golem Death Animation_2
+  - first:
+      213: -7576821623580473036
+    second: Purple Crystal Golem Death Animation_3
+  - first:
+      213: -9214545713457318245
+    second: Purple Crystal Golem Death Animation_4
+  - first:
+      213: -2869283141125909903
+    second: Purple Crystal Golem Death Animation_5
+  - first:
+      213: 5417120047737130786
+    second: Purple Crystal Golem Death Animation_6
+  - first:
+      213: 1624393231462505071
+    second: Purple Crystal Golem Death Animation_7
+  - first:
+      213: 3061867270883667827
+    second: Purple Crystal Golem Death Animation_8
+  - first:
+      213: 4469999886351163653
+    second: Purple Crystal Golem Death Animation_9
+  - first:
+      213: 1736034634192396717
+    second: Purple Crystal Golem Death Animation_10
+  - first:
+      213: 862199600774938090
+    second: Purple Crystal Golem Death Animation_11
+  - first:
+      213: -5453783985102162185
+    second: Purple Crystal Golem Death Animation_12
+  - first:
+      213: -3336209054934572558
+    second: Purple Crystal Golem Death Animation_13
+  - first:
+      213: -7056339208471726413
+    second: Purple Crystal Golem Death Animation_14
+  - first:
+      213: 8148239237754084387
+    second: Purple Crystal Golem Death Animation_15
+  - first:
+      213: 1305213295686208702
+    second: Purple Crystal Golem Death Animation_16
+  - first:
+      213: -849619467373630823
+    second: Purple Crystal Golem Death Animation_17
+  - first:
+      213: 2782244611805892235
+    second: Purple Crystal Golem Death Animation_18
+  - first:
+      213: -3193430974681795480
+    second: Purple Crystal Golem Death Animation_19
+  - first:
+      213: 8776513645439235445
+    second: Purple Crystal Golem Death Animation_20
+  - first:
+      213: -7874212173652917820
+    second: Purple Crystal Golem Death Animation_21
+  - first:
+      213: 3530858707573510311
+    second: Purple Crystal Golem Death Animation_22
+  - first:
+      213: -6653516787637802114
+    second: Purple Crystal Golem Death Animation_23
+  - first:
+      213: -719359009190275946
+    second: Purple Crystal Golem Death Animation_24
+  - first:
+      213: -3579808760326475849
+    second: Purple Crystal Golem Death Animation_25
+  - first:
+      213: 4786588200794107735
+    second: Purple Crystal Golem Death Animation_26
+  - first:
+      213: 754809031194119616
+    second: Purple Crystal Golem Death Animation_27
+  - first:
+      213: 7819972805149289341
+    second: Purple Crystal Golem Death Animation_28
+  - first:
+      213: 2489427478760194264
+    second: Purple Crystal Golem Death Animation_29
+  - first:
+      213: -7346371901268739498
+    second: Purple Crystal Golem Death Animation_30
+  - first:
+      213: -3074105065728167859
+    second: Purple Crystal Golem Death Animation_31
+  - first:
+      213: -2346948952165301716
+    second: Purple Crystal Golem Death Animation_32
+  - first:
+      213: -3883653833505363506
+    second: Purple Crystal Golem Death Animation_33
+  - first:
+      213: -3932877182440886546
+    second: Purple Crystal Golem Death Animation_34
+  - first:
+      213: -6082386767526878904
+    second: Purple Crystal Golem Death Animation_35
+  - first:
+      213: 1074446303845069763
+    second: Purple Crystal Golem Death Animation_36
+  - first:
+      213: 485643417838434723
+    second: Purple Crystal Golem Death Animation_37
+  - first:
+      213: -7651523596389795844
+    second: Purple Crystal Golem Death Animation_38
+  - first:
+      213: -2111408853429120511
+    second: Purple Crystal Golem Death Animation_39
+  - first:
+      213: 5638939409716799651
+    second: Purple Crystal Golem Death Animation_40
+  - first:
+      213: 299550018183742647
+    second: Purple Crystal Golem Death Animation_41
+  - first:
+      213: -6713422509576433044
+    second: Purple Crystal Golem Death Animation_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Death_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 164
+        width: 372
+        height: 425
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0eed1ebb1a975d748b50e4904a52e891
+      internalID: 767511637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death_1
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 164
+        width: 325
+        height: 378
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d1971e13cb98464da3f161d4d667731
+      internalID: -53123659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death_2
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 164
+        width: 328
+        height: 362
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20b441e7c890f434288a5cd49af5162b
+      internalID: 807064005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death_3
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 166
+        width: 346
+        height: 296
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 186b8c4bb1e894c4789126599e82cedc
+      internalID: 1720011948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death_4
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 166
+        width: 380
+        height: 262
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a922b6b16a52b74aa023fcd2a84ff01
+      internalID: -1175840938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death_5
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 171
+        width: 368
+        height: 257
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 615c1563e1d594842a36d29454fb2cf9
+      internalID: 877036415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f6c929826c2c4464181cd9fcf7a1d9a7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Death_0: 767511637
+      Death_1: -53123659
+      Death_2: 807064005
+      Death_3: 1720011948
+      Death_4: -1175840938
+      Death_5: 877036415
+      Purple Crystal Golem Death Animation_0: -1642927874297354540
+      Purple Crystal Golem Death Animation_1: -5710907129025700937
+      Purple Crystal Golem Death Animation_10: 1736034634192396717
+      Purple Crystal Golem Death Animation_11: 862199600774938090
+      Purple Crystal Golem Death Animation_12: -5453783985102162185
+      Purple Crystal Golem Death Animation_13: -3336209054934572558
+      Purple Crystal Golem Death Animation_14: -7056339208471726413
+      Purple Crystal Golem Death Animation_15: 8148239237754084387
+      Purple Crystal Golem Death Animation_16: 1305213295686208702
+      Purple Crystal Golem Death Animation_17: -849619467373630823
+      Purple Crystal Golem Death Animation_18: 2782244611805892235
+      Purple Crystal Golem Death Animation_19: -3193430974681795480
+      Purple Crystal Golem Death Animation_2: 2675037668126615536
+      Purple Crystal Golem Death Animation_20: 8776513645439235445
+      Purple Crystal Golem Death Animation_21: -7874212173652917820
+      Purple Crystal Golem Death Animation_22: 3530858707573510311
+      Purple Crystal Golem Death Animation_23: -6653516787637802114
+      Purple Crystal Golem Death Animation_24: -719359009190275946
+      Purple Crystal Golem Death Animation_25: -3579808760326475849
+      Purple Crystal Golem Death Animation_26: 4786588200794107735
+      Purple Crystal Golem Death Animation_27: 754809031194119616
+      Purple Crystal Golem Death Animation_28: 7819972805149289341
+      Purple Crystal Golem Death Animation_29: 2489427478760194264
+      Purple Crystal Golem Death Animation_3: -7576821623580473036
+      Purple Crystal Golem Death Animation_30: -7346371901268739498
+      Purple Crystal Golem Death Animation_31: -3074105065728167859
+      Purple Crystal Golem Death Animation_32: -2346948952165301716
+      Purple Crystal Golem Death Animation_33: -3883653833505363506
+      Purple Crystal Golem Death Animation_34: -3932877182440886546
+      Purple Crystal Golem Death Animation_35: -6082386767526878904
+      Purple Crystal Golem Death Animation_36: 1074446303845069763
+      Purple Crystal Golem Death Animation_37: 485643417838434723
+      Purple Crystal Golem Death Animation_38: -7651523596389795844
+      Purple Crystal Golem Death Animation_39: -2111408853429120511
+      Purple Crystal Golem Death Animation_4: -9214545713457318245
+      Purple Crystal Golem Death Animation_40: 5638939409716799651
+      Purple Crystal Golem Death Animation_41: 299550018183742647
+      Purple Crystal Golem Death Animation_42: -6713422509576433044
+      Purple Crystal Golem Death Animation_5: -2869283141125909903
+      Purple Crystal Golem Death Animation_6: 5417120047737130786
+      Purple Crystal Golem Death Animation_7: 1624393231462505071
+      Purple Crystal Golem Death Animation_8: 3061867270883667827
+      Purple Crystal Golem Death Animation_9: 4469999886351163653
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

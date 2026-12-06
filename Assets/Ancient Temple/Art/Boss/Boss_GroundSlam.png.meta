@@ -1,0 +1,421 @@
+fileFormatVersion: 2
+guid: a084b03756772944c8e6e50f03856efc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7315932072768378456
+    second: Golem Ground Slam Animation Frames_0
+  - first:
+      213: -7307671921600576266
+    second: Golem Ground Slam Animation Frames_1
+  - first:
+      213: -9217538302683941249
+    second: Golem Ground Slam Animation Frames_2
+  - first:
+      213: -7285502549160856878
+    second: Golem Ground Slam Animation Frames_3
+  - first:
+      213: -1832024994742126273
+    second: Golem Ground Slam Animation Frames_4
+  - first:
+      213: 8795320940314269261
+    second: Golem Ground Slam Animation Frames_5
+  - first:
+      213: 8003099287936289190
+    second: Golem Ground Slam Animation Frames_6
+  - first:
+      213: -3869225437734534400
+    second: Golem Ground Slam Animation Frames_7
+  - first:
+      213: -6555482159263984296
+    second: Golem Ground Slam Animation Frames_8
+  - first:
+      213: -9045420774435099073
+    second: Golem Ground Slam Animation Frames_9
+  - first:
+      213: -6422589140256892289
+    second: Golem Ground Slam Animation Frames_10
+  - first:
+      213: -5288036397536673971
+    second: Golem Ground Slam Animation Frames_11
+  - first:
+      213: -747008298473328049
+    second: Golem Ground Slam Animation Frames_12
+  - first:
+      213: 2738734987565718742
+    second: Golem Ground Slam Animation Frames_13
+  - first:
+      213: 6606905828750258637
+    second: Golem Ground Slam Animation Frames_14
+  - first:
+      213: -5492729280783649258
+    second: Golem Ground Slam Animation Frames_15
+  - first:
+      213: 8592403917216927653
+    second: Golem Ground Slam Animation Frames_16
+  - first:
+      213: -1827801524615675052
+    second: Golem Ground Slam Animation Frames_17
+  - first:
+      213: 6401773915838922239
+    second: Golem Ground Slam Animation Frames_18
+  - first:
+      213: -2694686413035126989
+    second: Golem Ground Slam Animation Frames_19
+  - first:
+      213: -2451192518484459656
+    second: Golem Ground Slam Animation Frames_20
+  - first:
+      213: -342269761836656031
+    second: Golem Ground Slam Animation Frames_21
+  - first:
+      213: 4676325732079052539
+    second: Golem Ground Slam Animation Frames_22
+  - first:
+      213: -3400166657972444138
+    second: Golem Ground Slam Animation Frames_23
+  - first:
+      213: 5060782882881713831
+    second: Golem Ground Slam Animation Frames_24
+  - first:
+      213: 6673300480727351611
+    second: Golem Ground Slam Animation Frames_25
+  - first:
+      213: -4841959006337526330
+    second: Golem Ground Slam Animation Frames_26
+  - first:
+      213: -4923302365919163494
+    second: Golem Ground Slam Animation Frames_27
+  - first:
+      213: -307437292053109996
+    second: Golem Ground Slam Animation Frames_28
+  - first:
+      213: -4353886105430957592
+    second: Golem Ground Slam Animation Frames_29
+  - first:
+      213: 263463381032332615
+    second: Golem Ground Slam Animation Frames_30
+  - first:
+      213: -1015248086516925689
+    second: Golem Ground Slam Animation Frames_31
+  - first:
+      213: -9042539617616351629
+    second: Golem Ground Slam Animation Frames_32
+  - first:
+      213: 7428823495952921848
+    second: Golem Ground Slam Animation Frames_33
+  - first:
+      213: -2204892910663969524
+    second: Golem Ground Slam Animation Frames_34
+  - first:
+      213: -6786250967025723470
+    second: Golem Ground Slam Animation Frames_35
+  - first:
+      213: -4484813520083430902
+    second: Golem Ground Slam Animation Frames_36
+  - first:
+      213: -5060649442293525356
+    second: Golem Ground Slam Animation Frames_37
+  - first:
+      213: -5852102867659519102
+    second: Golem Ground Slam Animation Frames_38
+  - first:
+      213: 7022023273911104651
+    second: Golem Ground Slam Animation Frames_39
+  - first:
+      213: -1335748743262016690
+    second: Golem Ground Slam Animation Frames_40
+  - first:
+      213: -7583993173897968647
+    second: Golem Ground Slam Animation Frames_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_GroundSlam_1
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 185
+        width: 331
+        height: 315
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f427a3d09e712a5f0800000000000000
+      internalID: -747008298473328049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_GroundSlam_3
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 183
+        width: 308
+        height: 372
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1fd1ba8d170bb50800000000000000
+      internalID: 6606905828750258637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_GroundSlam_4
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 166
+        width: 413
+        height: 277
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5afc36496d95e3770800000000000000
+      internalID: 8592403917216927653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_GroundSlam_5
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 163
+        width: 391
+        height: 262
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4538d5d823852a6e0800000000000000
+      internalID: -1827801524615675052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_GroundSlam_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 185
+        width: 327
+        height: 317
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fca7b6d753225ee4c990263fbed85773
+      internalID: 1122554961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_GroundSlam_2
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 186
+        width: 314
+        height: 364
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51c76ca007173fc48bad4be0c1646fad
+      internalID: -2034040627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 76ad93418f6d07a4c88d099c40295b69
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_GroundSlam_0: 1122554961
+      Boss_GroundSlam_1: -747008298473328049
+      Boss_GroundSlam_2: -2034040627
+      Boss_GroundSlam_3: 6606905828750258637
+      Boss_GroundSlam_4: 8592403917216927653
+      Boss_GroundSlam_5: -1827801524615675052
+      Golem Ground Slam Animation Frames_0: -7315932072768378456
+      Golem Ground Slam Animation Frames_1: -7307671921600576266
+      Golem Ground Slam Animation Frames_10: -6422589140256892289
+      Golem Ground Slam Animation Frames_11: -5288036397536673971
+      Golem Ground Slam Animation Frames_13: 2738734987565718742
+      Golem Ground Slam Animation Frames_15: -5492729280783649258
+      Golem Ground Slam Animation Frames_18: 6401773915838922239
+      Golem Ground Slam Animation Frames_19: -2694686413035126989
+      Golem Ground Slam Animation Frames_2: -9217538302683941249
+      Golem Ground Slam Animation Frames_20: -2451192518484459656
+      Golem Ground Slam Animation Frames_21: -342269761836656031
+      Golem Ground Slam Animation Frames_22: 4676325732079052539
+      Golem Ground Slam Animation Frames_23: -3400166657972444138
+      Golem Ground Slam Animation Frames_24: 5060782882881713831
+      Golem Ground Slam Animation Frames_25: 6673300480727351611
+      Golem Ground Slam Animation Frames_26: -4841959006337526330
+      Golem Ground Slam Animation Frames_27: -4923302365919163494
+      Golem Ground Slam Animation Frames_28: -307437292053109996
+      Golem Ground Slam Animation Frames_29: -4353886105430957592
+      Golem Ground Slam Animation Frames_3: -7285502549160856878
+      Golem Ground Slam Animation Frames_30: 263463381032332615
+      Golem Ground Slam Animation Frames_31: -1015248086516925689
+      Golem Ground Slam Animation Frames_32: -9042539617616351629
+      Golem Ground Slam Animation Frames_33: 7428823495952921848
+      Golem Ground Slam Animation Frames_34: -2204892910663969524
+      Golem Ground Slam Animation Frames_35: -6786250967025723470
+      Golem Ground Slam Animation Frames_36: -4484813520083430902
+      Golem Ground Slam Animation Frames_37: -5060649442293525356
+      Golem Ground Slam Animation Frames_38: -5852102867659519102
+      Golem Ground Slam Animation Frames_39: 7022023273911104651
+      Golem Ground Slam Animation Frames_4: -1832024994742126273
+      Golem Ground Slam Animation Frames_40: -1335748743262016690
+      Golem Ground Slam Animation Frames_41: -7583993173897968647
+      Golem Ground Slam Animation Frames_5: 8795320940314269261
+      Golem Ground Slam Animation Frames_6: 8003099287936289190
+      Golem Ground Slam Animation Frames_7: -3869225437734534400
+      Golem Ground Slam Animation Frames_8: -6555482159263984296
+      Golem Ground Slam Animation Frames_9: -9045420774435099073
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

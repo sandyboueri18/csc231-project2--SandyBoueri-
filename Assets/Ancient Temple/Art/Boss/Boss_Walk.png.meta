@@ -135,15 +135,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Purple-Eyed Moss Golem Walk Cycle_0
+      name: Boss_Walk_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 374
-        height: 562
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 24
+        y: 140
+        width: 350
+        height: 422
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -157,15 +157,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Purple-Eyed Moss Golem Walk Cycle_1
+      name: Boss_Walk_1
       rect:
         serializedVersion: 2
-        x: 185
-        y: 0
-        width: 620
-        height: 716
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 380
+        y: 140
+        width: 362
+        height: 423
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -179,15 +179,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Purple-Eyed Moss Golem Walk Cycle_2
+      name: Boss_Walk_2
       rect:
         serializedVersion: 2
-        x: 756
-        y: 152
-        width: 337
-        height: 556
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 759
+        y: 140
+        width: 330
+        height: 431
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -201,15 +201,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Purple-Eyed Moss Golem Walk Cycle_3
+      name: Boss_Walk_3
       rect:
         serializedVersion: 2
         x: 1088
-        y: 17
+        y: 140
         width: 371
-        height: 699
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        height: 418
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -223,15 +223,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Purple-Eyed Moss Golem Walk Cycle_4
+      name: Boss_Walk_4
       rect:
         serializedVersion: 2
-        x: 1440
-        y: 67
-        width: 363
-        height: 649
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1469
+        y: 140
+        width: 331
+        height: 426
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -245,37 +245,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Purple-Eyed Moss Golem Walk Cycle_5
-      rect:
-        serializedVersion: 2
-        x: 1455
-        y: 289
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fc15a6a225c708090800000000000000
-      internalID: -8034285042888191537
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple-Eyed Moss Golem Walk Cycle_6
+      name: Boss_Walk_5
       rect:
         serializedVersion: 2
         x: 1842
-        y: 17
+        y: 140
         width: 330
-        height: 699
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        height: 422
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -288,121 +266,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Purple-Eyed Moss Golem Walk Cycle_7
-      rect:
-        serializedVersion: 2
-        x: 932
-        y: 146
-        width: 40
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6222a6006637f91e0800000000000000
-      internalID: -2188904011947957722
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple-Eyed Moss Golem Walk Cycle_8
-      rect:
-        serializedVersion: 2
-        x: 639
-        y: 81
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5a8b734b9c9b0cd10800000000000000
-      internalID: 2143917698591471781
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple-Eyed Moss Golem Walk Cycle_9
-      rect:
-        serializedVersion: 2
-        x: 913
-        y: 23
-        width: 140
-        height: 76
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 40116cbb6063f2160800000000000000
-      internalID: 7002875348132434180
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple-Eyed Moss Golem Walk Cycle_10
-      rect:
-        serializedVersion: 2
-        x: 625
-        y: 65
-        width: 14
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 191cc1b51179fdd70800000000000000
-      internalID: 9070134275346317713
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple-Eyed Moss Golem Walk Cycle_11
-      rect:
-        serializedVersion: 2
-        x: 1490
-        y: 18
-        width: 56
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 66160dbc86e9e6e90800000000000000
-      internalID: -7030507795345546906
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: fcd8ad58bb23cf644af6ab44807bc927
     internalID: 0
     vertices: []
     indices: 
@@ -412,15 +280,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Purple-Eyed Moss Golem Walk Cycle_0: -3608552318758177866
-      Purple-Eyed Moss Golem Walk Cycle_1: 7320383914074927902
+      Boss_Walk_0: -3608552318758177866
+      Boss_Walk_1: 7320383914074927902
+      Boss_Walk_2: -6091951188574487957
+      Boss_Walk_3: -1165277845019501908
+      Boss_Walk_4: -5986359931024437733
+      Boss_Walk_5: 731886715850052846
       Purple-Eyed Moss Golem Walk Cycle_10: 9070134275346317713
       Purple-Eyed Moss Golem Walk Cycle_11: -7030507795345546906
-      Purple-Eyed Moss Golem Walk Cycle_2: -6091951188574487957
-      Purple-Eyed Moss Golem Walk Cycle_3: -1165277845019501908
-      Purple-Eyed Moss Golem Walk Cycle_4: -5986359931024437733
       Purple-Eyed Moss Golem Walk Cycle_5: -8034285042888191537
-      Purple-Eyed Moss Golem Walk Cycle_6: 731886715850052846
       Purple-Eyed Moss Golem Walk Cycle_7: -2188904011947957722
       Purple-Eyed Moss Golem Walk Cycle_8: 2143917698591471781
       Purple-Eyed Moss Golem Walk Cycle_9: 7002875348132434180

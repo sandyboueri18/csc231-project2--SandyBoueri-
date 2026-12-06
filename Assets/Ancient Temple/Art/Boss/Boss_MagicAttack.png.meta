@@ -1,31 +1,46 @@
 fileFormatVersion: 2
-guid: 43a6d21b4cd96e54898d48a423e7426f
+guid: 60bcf86245deda3478629b24f7eb0022
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5346858736641685589
-    second: Pixel-Art Golem Hit Animation Sprite Sheet_0
+      213: 1014508430769997130
+    second: Pixel Golem Druid Attack Sequence_0
   - first:
-      213: -1782957804826611310
-    second: Pixel-Art Golem Hit Animation Sprite Sheet_1
+      213: -8931271269517883481
+    second: Pixel Golem Druid Attack Sequence_1
   - first:
-      213: -2273503135038525782
-    second: Pixel-Art Golem Hit Animation Sprite Sheet_2
+      213: -5544666164704944143
+    second: Pixel Golem Druid Attack Sequence_2
   - first:
-      213: -8338872597728002026
-    second: Pixel-Art Golem Hit Animation Sprite Sheet_3
+      213: -6868897802080221382
+    second: Pixel Golem Druid Attack Sequence_3
   - first:
-      213: -4265915475316583952
-    second: Pixel-Art Golem Hit Animation Sprite Sheet_4
+      213: -2284909056492239823
+    second: Pixel Golem Druid Attack Sequence_4
   - first:
-      213: 5593781756701295517
-    second: Pixel-Art Golem Hit Animation Sprite Sheet_5
+      213: -9202492241350940228
+    second: Pixel Golem Druid Attack Sequence_5
   - first:
-      213: 2776794572945317145
-    second: Pixel-Art Golem Hit Animation Sprite Sheet_6
+      213: 484289852461956374
+    second: Pixel Golem Druid Attack Sequence_6
   - first:
-      213: -2586375157841498730
-    second: Pixel-Art Golem Hit Animation Sprite Sheet_7
+      213: 5007015925896728144
+    second: Pixel Golem Druid Attack Sequence_7
+  - first:
+      213: -3093194060059099654
+    second: Pixel Golem Druid Attack Sequence_8
+  - first:
+      213: 2574637218993553796
+    second: Pixel Golem Druid Attack Sequence_9
+  - first:
+      213: -8553223584469533549
+    second: Pixel Golem Druid Attack Sequence_10
+  - first:
+      213: -2090017434752180208
+    second: Pixel Golem Druid Attack Sequence_11
+  - first:
+      213: 8582536340437762841
+    second: Pixel Golem Druid Attack Sequence_12
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -123,177 +138,133 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Pixel-Art Golem Hit Animation Sprite Sheet_0
+      name: Boss_MagicAttack_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 29
-        width: 553
-        height: 692
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 25
+        y: 209
+        width: 300
+        height: 339
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 558b8bd21bbd33a40800000000000000
-      internalID: 5346858736641685589
+      spriteID: 51175c17a0628854d86b63cd263c47f6
+      internalID: 1881262536
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Pixel-Art Golem Hit Animation Sprite Sheet_1
+      name: Boss_MagicAttack_1
       rect:
         serializedVersion: 2
-        x: 0
-        y: 37
-        width: 5
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 338
+        y: 209
+        width: 306
+        height: 340
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 291bcc1b259a147e0800000000000000
-      internalID: -1782957804826611310
+      spriteID: 6b02882143f6c884e8e6918db4f1075f
+      internalID: 2057492439
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Pixel-Art Golem Hit Animation Sprite Sheet_2
+      name: Boss_MagicAttack_2
       rect:
         serializedVersion: 2
-        x: 553
-        y: 17
-        width: 496
-        height: 685
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 657
+        y: 209
+        width: 315
+        height: 336
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aaeaa48b1f4e270e0800000000000000
-      internalID: -2273503135038525782
+      spriteID: 7c559f1b7d69f964caed4e1736b393fe
+      internalID: 1156091091
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Pixel-Art Golem Hit Animation Sprite Sheet_3
+      name: Boss_MagicAttack_3
       rect:
         serializedVersion: 2
-        x: 804
-        y: 31
-        width: 10
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1000
+        y: 209
+        width: 333
+        height: 323
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6100f29bd8f564c80800000000000000
-      internalID: -8338872597728002026
+      spriteID: 1e3ea9ff3896a1c458da3c328b2cc111
+      internalID: 988473551
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Pixel-Art Golem Hit Animation Sprite Sheet_4
+      name: Boss_MagicAttack_4
       rect:
         serializedVersion: 2
-        x: 811
-        y: 33
-        width: 9
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1349
+        y: 209
+        width: 395
+        height: 327
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0f1d9eb1a7c6cc4c0800000000000000
-      internalID: -4265915475316583952
+      spriteID: 21864458257e029448f94d851d0246e5
+      internalID: -1678218243
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Pixel-Art Golem Hit Animation Sprite Sheet_5
+      name: Boss_MagicAttack_5
       rect:
         serializedVersion: 2
-        x: 1066
-        y: 9
-        width: 532
-        height: 645
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1749
+        y: 209
+        width: 409
+        height: 321
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d93cd3fdeda11ad40800000000000000
-      internalID: 5593781756701295517
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pixel-Art Golem Hit Animation Sprite Sheet_6
-      rect:
-        serializedVersion: 2
-        x: 1180
-        y: 19
-        width: 12
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 91d53a6b3f7298620800000000000000
-      internalID: 2776794572945317145
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pixel-Art Golem Hit Animation Sprite Sheet_7
-      rect:
-        serializedVersion: 2
-        x: 1620
-        y: 0
-        width: 549
-        height: 686
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 69d66f44f795b1cd0800000000000000
-      internalID: -2586375157841498730
+      spriteID: 39a9ac9d691222f45b525c34edaab95d
+      internalID: -1065309402
       vertices: []
       indices: 
       edges: []
@@ -302,7 +273,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5416abbac89cfee4ea668a3434328f11
     internalID: 0
     vertices: []
     indices: 
@@ -312,14 +283,25 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Pixel-Art Golem Hit Animation Sprite Sheet_0: 5346858736641685589
-      Pixel-Art Golem Hit Animation Sprite Sheet_1: -1782957804826611310
-      Pixel-Art Golem Hit Animation Sprite Sheet_2: -2273503135038525782
-      Pixel-Art Golem Hit Animation Sprite Sheet_3: -8338872597728002026
-      Pixel-Art Golem Hit Animation Sprite Sheet_4: -4265915475316583952
-      Pixel-Art Golem Hit Animation Sprite Sheet_5: 5593781756701295517
-      Pixel-Art Golem Hit Animation Sprite Sheet_6: 2776794572945317145
-      Pixel-Art Golem Hit Animation Sprite Sheet_7: -2586375157841498730
+      Boss_MagicAttack_0: 1881262536
+      Boss_MagicAttack_1: 2057492439
+      Boss_MagicAttack_2: 1156091091
+      Boss_MagicAttack_3: 988473551
+      Boss_MagicAttack_4: -1678218243
+      Boss_MagicAttack_5: -1065309402
+      Pixel Golem Druid Attack Sequence_0: 1014508430769997130
+      Pixel Golem Druid Attack Sequence_1: -8931271269517883481
+      Pixel Golem Druid Attack Sequence_10: -8553223584469533549
+      Pixel Golem Druid Attack Sequence_11: -2090017434752180208
+      Pixel Golem Druid Attack Sequence_12: 8582536340437762841
+      Pixel Golem Druid Attack Sequence_2: -5544666164704944143
+      Pixel Golem Druid Attack Sequence_3: -6868897802080221382
+      Pixel Golem Druid Attack Sequence_4: -2284909056492239823
+      Pixel Golem Druid Attack Sequence_5: -9202492241350940228
+      Pixel Golem Druid Attack Sequence_6: 484289852461956374
+      Pixel Golem Druid Attack Sequence_7: 5007015925896728144
+      Pixel Golem Druid Attack Sequence_8: -3093194060059099654
+      Pixel Golem Druid Attack Sequence_9: 2574637218993553796
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
