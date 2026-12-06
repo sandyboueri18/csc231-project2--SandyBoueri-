@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using System.Collections.Generic;
 
@@ -6,6 +7,7 @@ public class GuardianMagicDamage : MonoBehaviour
     [SerializeField] private int damage = 1;
     [SerializeField] private float batHitCooldown = 0.8f;
     [SerializeField] private float rootHitCooldown = 0.8f;
+    [SerializeField] private float bossHitCooldown = 0.8f;
 
     private Dictionary<CaveBatAI, float> nextHitTimes =
         new Dictionary<CaveBatAI, float>();
@@ -13,9 +15,11 @@ public class GuardianMagicDamage : MonoBehaviour
     private Dictionary<CorruptedRootGuardianAI, float> rootHitTimes =
         new Dictionary<CorruptedRootGuardianAI, float>();
 
+    private Dictionary<CorruptedGuardianBossAI, float> bossHitTimes =
+        new Dictionary<CorruptedGuardianBossAI, float>();
+
     private void OnParticleCollision(GameObject other)
     {
-        // Level 1: Poisonous mushrooms
         MushroomHealth mushroom =
             other.GetComponentInParent<MushroomHealth>();
 
@@ -24,7 +28,6 @@ public class GuardianMagicDamage : MonoBehaviour
             mushroom.TakeDamage(damage);
         }
 
-        // Level 2: Cave bats
         CaveBatAI bat =
             other.GetComponentInParent<CaveBatAI>();
 
@@ -39,11 +42,9 @@ public class GuardianMagicDamage : MonoBehaviour
             }
 
             nextHitTimes[bat] = Time.time + batHitCooldown;
-
             bat.TakeDamage(damage);
         }
 
-        // Level 3: Corrupted Root Guardians
         CorruptedRootGuardianAI root =
             other.GetComponentInParent<CorruptedRootGuardianAI>();
 
@@ -58,8 +59,26 @@ public class GuardianMagicDamage : MonoBehaviour
             }
 
             rootHitTimes[root] = Time.time + rootHitCooldown;
-
             root.TakeDamage(damage);
+        }
+
+        CorruptedGuardianBossAI boss =
+            other.GetComponentInParent<CorruptedGuardianBossAI>();
+
+        if (boss != null)
+        {
+            if (bossHitTimes.TryGetValue(boss, out float nextBossHitTime))
+            {
+                if (Time.time < nextBossHitTime)
+                {
+                    return;
+                }
+            }
+
+            bossHitTimes[boss] = Time.time + bossHitCooldown;
+            boss.TakeDamage(damage);
+
+            Debug.Log("PLAYER MAGIC HIT THE FINAL BOSS!");
         }
     }
 }

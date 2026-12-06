@@ -33,7 +33,17 @@ public class CorruptedGuardianBossAI : MonoBehaviour
     [SerializeField] private int attackDamage = 1;
     [SerializeField] private float impactDelay = 0.8f;
     [SerializeField] private float attackCooldown = 3f;
-
+    [Header("Magic Attack")]
+    [SerializeField] private Transform magicSpawnPoint;
+    [SerializeField] private GameObject magicProjectilePrefab;
+    [SerializeField] private float magicAttackRange = 10f;
+    [SerializeField] private float magicAttackCooldown = 4f;
+    [SerializeField] private float magicAttackDelay = 0.6f;
+    [Header("Magic Attack Sound")]
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip magicAttackSound;
+    [SerializeField] private AudioClip groundSlamSound;
+    private float nextMagicAttackTime = 0f;
     private bool isAttacking = false;
     private float nextAttackTime = 0f;
 
@@ -65,6 +75,14 @@ public class CorruptedGuardianBossAI : MonoBehaviour
                 player = guardian.transform;
             }
         }
+        Collider2D bossCollider = GetComponent<Collider2D>();
+
+        Collider2D playerCollider = player != null ? player.GetComponent<Collider2D>() : null;
+
+        if (bossCollider != null && playerCollider != null)
+        {
+            Physics2D.IgnoreCollision(bossCollider, playerCollider, true);
+        }
     }
 
     private void FixedUpdate()
@@ -94,10 +112,17 @@ public class CorruptedGuardianBossAI : MonoBehaviour
 
         FacePlayer();
 
-        if (distance <= attackRange &&
-            Time.time >= nextAttackTime)
+        if (distance <= attackRange && Time.time >= nextAttackTime)
         {
             StartCoroutine(GroundSlam());
+            return;
+        }
+
+        if (phaseTwo &&
+            distance <= magicAttackRange &&
+            Time.time >= nextMagicAttackTime)
+        {
+            StartCoroutine(MagicAttack());
             return;
         }
 
@@ -158,6 +183,16 @@ public class CorruptedGuardianBossAI : MonoBehaviour
                 position.z
             );
         }
+        if (magicSpawnPoint != null)
+        {
+            Vector3 position = magicSpawnPoint.localPosition;
+
+            magicSpawnPoint.localPosition = new Vector3(
+                Mathf.Abs(position.x) * direction,
+                position.y,
+                position.z
+            );
+        }
     }
 
     private IEnumerator GroundSlam()
@@ -171,6 +206,11 @@ public class CorruptedGuardianBossAI : MonoBehaviour
         Debug.Log("THE CORRUPTED GUARDIAN IS PREPARING A GROUND SLAM!");
 
         yield return new WaitForSeconds(impactDelay);
+
+        if (audioSource != null && groundSlamSound != null)
+        {
+            audioSource.PlayOneShot(groundSlamSound);
+        }
 
         Collider2D[] hits = Physics2D.OverlapCircleAll(
             groundSlamPoint.position,
@@ -195,6 +235,55 @@ public class CorruptedGuardianBossAI : MonoBehaviour
         isAttacking = false;
 
         nextAttackTime = Time.time + attackCooldown;
+    }
+    private IEnumerator MagicAttack()
+    {
+        isAttacking = true;
+
+        StopMovement();
+
+        animator.SetTrigger("magicAttack");
+        if (audioSource != null && magicAttackSound != null)
+        {
+            audioSource.PlayOneShot(magicAttackSound);
+        }
+
+        Debug.Log("THE CORRUPTED GUARDIAN IS CHARGING PURPLE MAGIC!");
+
+        yield return new WaitForSeconds(magicAttackDelay);
+
+        if (!isDead && player != null &&
+            magicProjectilePrefab != null &&
+            magicSpawnPoint != null)
+        {
+            Vector2 directionToPlayer =
+                (player.position - magicSpawnPoint.position).normalized;
+
+            GameObject projectile = Instantiate(
+                magicProjectilePrefab,
+                magicSpawnPoint.position,
+                Quaternion.identity
+            );
+
+            BossMagicProjectile projectileScript =
+                projectile.GetComponent<BossMagicProjectile>();
+
+            if (projectileScript != null)
+            {
+                projectileScript.SetDirection(directionToPlayer);
+            }
+            else
+            {
+                Destroy(projectile);
+                Debug.LogError("BossMagicProjectile script is missing!");
+            }
+        }
+
+        yield return new WaitForSeconds(0.4f);
+
+        isAttacking = false;
+
+        nextMagicAttackTime = Time.time + magicAttackCooldown;
     }
 
     private bool HasGroundAhead()
